@@ -1,6 +1,6 @@
 cask "claudenotch" do
-  version "0.44.1"
-  sha256 "44d37904ccf19304f08cb9fe9c006f999fa58e67b8971dd584139aa1e7e15787"
+  version "0.45.0"
+  sha256 "ec26a5ac608cdbec4688518d001103aee40aab00308c8a2d92532042c1d93b0e"
 
   # No `verified:`. Homebrew deprecated it and now prints a warning naming this
   # file and asking the user to report a bug in our tap, which is the first
